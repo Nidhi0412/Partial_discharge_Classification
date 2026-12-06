@@ -1,0 +1,4 @@
+ResNet50 / Geometric median / image holdout
+Class	Precision	Recall	F1	Support
+Nomex	0.981250	0.981250	0.981250	160
+Teflon	0.981250	0.981250	0.981250	160

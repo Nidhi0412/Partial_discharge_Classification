@@ -1,0 +1,22 @@
+{
+  "backbone": "ResNet50",
+  "checkpoint": "D:\\Yanolja_data_2026\\Yanolja_data\\Partial_discharge_Classification_minimal\\runs\\resnet50_corrected_20261105_01\\resnet50_finetune_final\\best.keras",
+  "checkpoint_sha256": "733c050765c8ba4e619eace93ded7f1bbcd581016128d7175502e3cb95ebb6d0",
+  "split_sha256": "8a3105f2efbe4b237f9c9c9f926c5b7cd26dbf73ffbf7b3369958dc71ba397f5",
+  "preprocessing": "resnet50_imagenet",
+  "embedding_layer": "global_average_pooling2d",
+  "embedding_dimension": 2048,
+  "development_images": 1280,
+  "holdout_images": 320,
+  "robustness_repeats": 10,
+  "seed": 42,
+  "packages": {
+    "tensorflow": "2.22.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "fit": "Fixed head parameters; all development images; frozen final checkpoint",
+  "scores": "Centroid and SVM scores are sigmoid-transformed margins, not calibrated probabilities"
+}

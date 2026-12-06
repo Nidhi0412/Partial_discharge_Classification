@@ -1,0 +1,4 @@
+ResNet50 / SVM / image holdout
+Class	Precision	Recall	F1	Support
+Nomex	0.993789	1.000000	0.996885	160
+Teflon	1.000000	0.993750	0.996865	160

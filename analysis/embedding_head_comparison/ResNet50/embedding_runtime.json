@@ -1,0 +1,1 @@
+{"backend":"ONNX Runtime DirectML","onnxruntime":"1.24.4","onnx":"1.23.2","tf2onnx":"1.17.0","parity":"The first embedding batch in each partition matched native TensorFlow within atol=1e-4 and rtol=1e-3."}
