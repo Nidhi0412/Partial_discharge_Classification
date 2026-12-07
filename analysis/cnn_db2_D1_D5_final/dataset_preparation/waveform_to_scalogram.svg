@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 330" role="img" aria-labelledby="title">
+  <title id="title">Source waveform to training-compatible scalogram workflow</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#285367"/>
+    </marker>
+  </defs>
+  <rect width="1060" height="330" fill="#ffffff"/>
+  <g fill="#edf5f8" stroke="#285367" stroke-width="1.5">
+    <rect x="20" y="36" width="230" height="95" rx="10"/>
+    <rect x="280" y="36" width="230" height="95" rx="10"/>
+    <rect x="540" y="36" width="230" height="95" rx="10"/>
+    <rect x="800" y="36" width="240" height="95" rx="10"/>
+    <rect x="800" y="198" width="240" height="95" rx="10"/>
+    <rect x="540" y="198" width="230" height="95" rx="10"/>
+    <rect x="280" y="198" width="230" height="95" rx="10"/>
+    <rect x="20" y="198" width="230" height="95" rx="10"/>
+  </g>
+  <g fill="none" stroke="#285367" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M251 84H277"/><path d="M511 84H537"/><path d="M771 84H797"/>
+    <path d="M920 132V195"/><path d="M799 245H773"/><path d="M539 245H513"/><path d="M279 245H253"/>
+  </g>
+  <g fill="#173542" font-family="Arial, sans-serif" text-anchor="middle" font-size="15">
+    <text x="135" y="69" font-weight="bold">400 original CSVs</text>
+    <text x="135" y="95">Verify CH1 and source hashes</text>
+    <text x="395" y="69" font-weight="bold">338 waveform parents</text>
+    <text x="395" y="95">54 duplicates · 8 invalid</text>
+    <text x="655" y="69" font-weight="bold">Common physical grid</text>
+    <text x="655" y="95">0.8 ns · 4,375 samples</text>
+    <text x="920" y="69" font-weight="bold">Fixed parent split</text>
+    <text x="920" y="95">271 development · 67 holdout</text>
+    <text x="920" y="231" font-weight="bold">db2 DWT, depth 5</text>
+    <text x="920" y="257">True levels D1 through D5</text>
+    <text x="655" y="231" font-weight="bold">Morlet CWT per detail</text>
+    <text x="655" y="257">Magnitude · scales 2–127</text>
+    <text x="395" y="231" font-weight="bold">1,690 verified PNGs</text>
+    <text x="395" y="257">224 × 224 · per-image normalization</text>
+    <text x="135" y="231" font-weight="bold">Trainer-compatible manifest</text>
+    <text x="135" y="257">Five folds · holdout preserved</text>
+  </g>
+</svg>

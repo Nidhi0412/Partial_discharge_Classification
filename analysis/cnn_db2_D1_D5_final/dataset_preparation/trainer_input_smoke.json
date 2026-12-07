@@ -1,0 +1,28 @@
+{
+  "validation_partition_only": true,
+  "model_fit": false,
+  "profiles": {
+    "unit_scale": {
+      "shape": [
+        2,
+        224,
+        224,
+        3
+      ],
+      "min": 0.0,
+      "max": 1.0,
+      "labels_verified": true
+    },
+    "resnet50_imagenet": {
+      "shape": [
+        2,
+        224,
+        224,
+        3
+      ],
+      "min": -123.68000030517578,
+      "max": 151.06100463867188,
+      "labels_verified": true
+    }
+  }
+}

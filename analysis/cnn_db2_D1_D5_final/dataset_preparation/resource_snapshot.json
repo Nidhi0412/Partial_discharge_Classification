@@ -1,0 +1,9 @@
+{
+  "free_disk_gib": 576.5549964904785,
+  "free_ram_gib": 0.24818038940429688,
+  "logical_cpus": 8,
+  "nvidia_smi": "GeForce MX250, 2048 MiB, 1759 MiB",
+  "native_runtime": "TensorFlow 2.22 in the local Windows environment was previously CPU-only",
+  "checkpoint_recovery": "Existing bounded resource checks, process lock and transactional epoch recovery retained",
+  "mobile_initial_weights": "Verify cached official weights or download before Phase 2; no prior PD checkpoints"
+}
