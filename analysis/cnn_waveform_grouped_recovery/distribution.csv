@@ -1,0 +1,5 @@
+cell,raw,eligible,duplicate,development,holdout,fold_1,fold_2,fold_3,fold_4,fold_5,images_A,images_B,images_C,invalid
+NP,100,47,53,38,9,8,8,7,8,7,188,235,47,
+NF,100,100,,80,20,16,16,16,16,16,400,500,100,
+TP,100,99,,79,20,16,15,16,16,16,396,495,99,1
+TF,100,92,1,74,18,14,15,15,15,15,368,460,92,7

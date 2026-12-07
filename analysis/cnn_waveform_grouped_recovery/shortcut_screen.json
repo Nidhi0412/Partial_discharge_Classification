@@ -1,0 +1,8 @@
+{
+  "development_oof_balanced_accuracy": {
+    "acquisition_only": 1.0,
+    "baseline_only": 0.9121247369004098,
+    "rendering_bound_only": 0.9167220560540601
+  },
+  "note": "Rendering bound is signal-derived. Scores flag separability; they do not establish a causal shortcut."
+}

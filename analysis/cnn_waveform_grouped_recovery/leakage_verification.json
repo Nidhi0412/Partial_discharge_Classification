@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "all_children_follow_parent": true,
+  "representation_counts_complete": true,
+  "boundaries": {
+    "holdout": {
+      "train_parents": 271,
+      "evaluation_parents": 67,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    },
+    "fold_1": {
+      "train_parents": 217,
+      "evaluation_parents": 54,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    },
+    "fold_2": {
+      "train_parents": 217,
+      "evaluation_parents": 54,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    },
+    "fold_3": {
+      "train_parents": 217,
+      "evaluation_parents": 54,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    },
+    "fold_4": {
+      "train_parents": 216,
+      "evaluation_parents": 55,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    },
+    "fold_5": {
+      "train_parents": 217,
+      "evaluation_parents": 54,
+      "overlaps": {
+        "recording_id": 0,
+        "source_sha256": 0,
+        "ch1_sha256": 0,
+        "group_id": 0,
+        "image_sha256": 0
+      }
+    }
+  }
+}
