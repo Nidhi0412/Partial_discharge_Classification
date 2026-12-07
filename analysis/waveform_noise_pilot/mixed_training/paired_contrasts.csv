@@ -1,0 +1,13 @@
+db,comparison,delta,lower_95,upper_95
+20,mixed gnostic minus mixed centroid,0.0,0.0,0.0
+20,mixed gnostic minus mixed geometric_median,0.0,0.0,0.0
+20,mixed gnostic minus noisy gnostic,0.0259936015749969,0.0,0.06984462565857912
+20,mixed gnostic minus original gnostic,-0.026048696780404224,-0.08066378066378066,0.0
+10,mixed gnostic minus mixed centroid,0.02929535575383213,0.0,0.09488017429193907
+10,mixed gnostic minus mixed geometric_median,0.0,0.0,0.0
+10,mixed gnostic minus noisy gnostic,0.10219192178765302,0.011535668398413468,0.2122991076455746
+10,mixed gnostic minus original gnostic,-0.11024540451863551,-0.24299281858492378,-0.001103471691706881
+0,mixed gnostic minus mixed centroid,-0.03019511231433573,-0.09973008589427355,0.028399070065736737
+0,mixed gnostic minus mixed geometric_median,-0.016477013451309325,-0.08256799803969617,0.03469002695417792
+0,mixed gnostic minus noisy gnostic,0.19580744167888398,0.06618878542238897,0.32358622670090725
+0,mixed gnostic minus original gnostic,-0.38808360107945933,-0.5319680923667309,-0.24477687930518108

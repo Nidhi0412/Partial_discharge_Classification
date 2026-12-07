@@ -1,0 +1,8 @@
+{
+  "contrast": "gnostic minus mean centroid, 0 dB",
+  "mean_delta": 0.0,
+  "lower_95": 0.0,
+  "upper_95": 0.0,
+  "holdout_parents": 39,
+  "interval": "Paired stratified parent bootstrap, conditional on these fitted models and seeds"
+}
