@@ -1,5 +1,24 @@
 # UHF partial-discharge insulation classification
 
+## Latest completed study: 10 December 2026
+
+The waveform-grouped db2 D1-D5 CNN study has completed all training, locked-holdout evaluation, statistical analysis, and publication asset preparation.
+
+- [Results and discussion](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/manuscript_results_package/RESULTS_AND_DISCUSSION.md)
+- [Methodology](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/manuscript_results_package/METHODOLOGY.md)
+- [Publication tables](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/manuscript_results_package/TABLES.md)
+- [Figures: single-column](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/figures/single_column) | [double-column](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/figures/double_column)
+- [Package guide and HTML report/gallery](analysis/cnn_db2_D1_D5_final/phase2_20261209_04/ieee_publication_20261210/README.md)
+- [Dataset preparation audit](analysis/cnn_db2_D1_D5_final/local_rebuild_20261209_v3/dataset_preparation/DATASET_PREPARATION_REPORT.md)
+
+The package includes 30 figure designs and five table designs, each at single- and double-column widths, with vector PDF and 650 dpi PNG exports. Saved predictions, waveform-group confidence intervals, paired comparisons, source records, and artifact hashes are included. Acquisition confounding and unverified specimen/session independence are discussed explicitly. Full training checkpoints and source waveform/scalogram datasets remain in local storage.
+
+Download the repository to open the HTML report and gallery locally. GitHub displays the Markdown, PDF and PNG files directly.
+
+## Historical workflow notes
+
+The dated operational notes below describe earlier stages. Use the completed study links above for the current results.
+
 **2026-11-04 correction:** the unattended no-augmentation run has been stopped
 at the user's request. Its files are preserved under `runs/overnight_20261103_01`;
 do not resume that queue. The final primary profile is `scalogram-image`, with

@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-12-10T00:29:34.146801+00:00",
+  "checkpoints": {
+    "small_cnn": {
+      "path": "D:\\Nidhiiiiii\\pd2_20261209_04\\small_cnn\\final\\best.keras",
+      "sha256": "f4f37bb259f930d7ee213b36f49f34d5d18cc676fe25160da4237a9988501516",
+      "note": "Not yet evaluated on locked holdout"
+    },
+    "mobilenetv3_small_frozen": {
+      "path": "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_frozen\\final\\best.keras",
+      "sha256": "7fc478fb5e2f0a722a744db8203c5c481bd04ede8a65b905d7476d55e8beaff6",
+      "note": "Not yet evaluated on locked holdout"
+    },
+    "mobilenetv3_small_finetuned": {
+      "path": "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_finetuned\\final\\best.keras",
+      "sha256": "306da0e628b2e11e10617cba15b0b3c6da71b641c3afcffb1c5d2740a664f331",
+      "note": "Not yet evaluated on locked holdout"
+    },
+    "vgg16": {
+      "path": "D:\\Nidhiiiiii\\pd2_20261209_04\\vgg16\\final\\best.keras",
+      "sha256": "70ee03930ed5f721d1094f47837d39e600ac8397b7db308540f21ecee6682f4c",
+      "note": "Not yet evaluated on locked holdout"
+    },
+    "resnet50_corrected": {
+      "path": "D:\\Nidhiiiiii\\pd2_20261209_04\\resnet50_corrected\\final\\best.keras",
+      "sha256": "6f1b1140805c343058e3de05690193e492fda03ccd6475d978469d2aee86b425",
+      "note": "Not yet evaluated on locked holdout"
+    }
+  },
+  "policy": "All five configurations evaluated once after all CV/final fits complete; threshold >=0.5; mean exactly D1-D5",
+  "final_fit_membership_sha256": "281a13684cc7f62ef968963d0a6f25ac4a9a3e193ea26f8ca5531c806bb22170"
+}

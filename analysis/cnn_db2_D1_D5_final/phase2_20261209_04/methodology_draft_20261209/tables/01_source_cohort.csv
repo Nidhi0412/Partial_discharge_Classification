@@ -1,0 +1,6 @@
+﻿Configuration,Original CSVs,Duplicate CH1 traces,Invalid traces,Eligible waveforms,Selected images
+Nomex-pointed,100,53,0,47,235
+Nomex-flat,100,0,0,100,500
+Teflon-pointed,100,0,1,99,495
+Teflon-flat,100,1,7,92,460
+Total,400,54,8,338,1690

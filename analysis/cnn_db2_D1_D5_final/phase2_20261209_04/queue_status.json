@@ -1,0 +1,10 @@
+{
+  "status": "TRAINING_HOLDOUT_AND_PUBLICATION_ASSETS_COMPLETE",
+  "updated_utc": "2026-12-10T00:31:10.024277+00:00",
+  "supervisor_pid": 13516,
+  "completed_jobs": 17,
+  "note": "All 17 training/evaluation jobs and the statistical, figure, table and results discussion package are complete. Publication assets are local; journal submission has not been performed.",
+  "training_queue_final_status": "TRAINING_AND_HOLDOUT_COMPLETE_REPORT_PACKAGE_PENDING",
+  "publication_package": "ieee_publication_20261210",
+  "publication_completed_utc": "2026-12-10T06:38:01.564164+00:00"
+}

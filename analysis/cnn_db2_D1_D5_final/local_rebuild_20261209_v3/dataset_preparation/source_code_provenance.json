@@ -1,0 +1,42 @@
+{
+  "reference_commit": "f47b513",
+  "current_commit": "46d2b366d7d77d22772324e771e4f9fcaa18118b",
+  "historical_sources_sha256": {
+    "code/prepare_waveform_grouped_recovery.py": "48f65ee81a30d6c050550ecf6daffffd21a985ba905257bdd7ca5bf1d9b7f96f",
+    "code/dataset_manifest.py": "76ae4157ab5bcf6105afcc639d2666cfd4e5f0bee7c91f81af77bdbbff802697",
+    "code/wavelet_pipeline.py": "1718d8ee0fd7608fd8c8159686e60b6e287618ba644891c9457961f3742b26b8"
+  },
+  "file_sha256": {
+    "rebuild_db2_phase1.py": "fe82e5805a8f9a57db74e9e2a7039a27f15d9fa90a1fa1578f24025d935eae59",
+    "audit_db2_final_dataset.py": "d759b092df728a35c0c8f3667cbe0c377f08ef42ad49452c62bbd2294858f6cd",
+    "prepare_waveform_grouped_recovery.py": "48f65ee81a30d6c050550ecf6daffffd21a985ba905257bdd7ca5bf1d9b7f96f",
+    "wavelet_pipeline.py": "1718d8ee0fd7608fd8c8159686e60b6e287618ba644891c9457961f3742b26b8",
+    "dataset_manifest.py": "76ae4157ab5bcf6105afcc639d2666cfd4e5f0bee7c91f81af77bdbbff802697",
+    "training_pipeline.py": "ab63df07817ccc20778469e56bfad65e6d40c23330d42261b9099a929ffd3d58",
+    "training_safety.py": "fa3a352ca24bdf7a86042ea29e8ce6bf9ac84531e999ad9312a2bf36c5dacc0a",
+    "scalogram_augmentation.py": "42d2cb7996ed4e350992cf74b55e7aa27394948954afb643387f4f88501138c2"
+  },
+  "companion_signal_pipeline_sha256": "d2490094051d66594322ca2278aa52f19dcbdbe6c1b65ddf88248216914073d3",
+  "packages": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "PyWavelets": "1.9.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1"
+  },
+  "invocation": [
+    "code/rebuild_db2_phase1.py",
+    "--raw",
+    "D:\\Nidhiiiiii\\Multi-class-Machine-gnotics-codes\\Multi-class-Machine-gnotics-codes\\Data for Classification",
+    "--mg",
+    "D:\\Nidhiiiiii\\mg-pd-robustness-study\\study_workflow",
+    "--out",
+    "analysis/cnn_db2_D1_D5_final/local_rebuild_20261209_v3",
+    "--reuse-recovery",
+    "analysis/cnn_db2_D1_D5_final/local_rebuild_20261209_v2/recovery"
+  ],
+  "previous_computer_outputs_available": false
+}

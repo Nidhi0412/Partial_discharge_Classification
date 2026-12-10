@@ -1,0 +1,16 @@
+{
+  "stage": "PUBLICATION_ASSETS_COMPLETE",
+  "completed_utc": "2026-12-10T06:37:36.438200+00:00",
+  "figure_designs": 30,
+  "table_designs": 5,
+  "layouts_per_design": 2,
+  "pdf_png_pairs": 70,
+  "statistical_analysis_complete": true,
+  "results_discussion_and_methodology_complete": true,
+  "pdf_dimensions_fonts_and_resolution_verified": true,
+  "rendered_pdf_contact_sheets_visually_reviewed": 6,
+  "visible_text_clipping": 0,
+  "text_overlap_candidates": 0,
+  "cnn_fit_or_predict_called": false,
+  "recording_group_bootstrap_units_coincide": true
+}

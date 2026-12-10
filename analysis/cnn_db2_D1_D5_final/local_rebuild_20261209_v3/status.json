@@ -1,0 +1,9 @@
+{
+  "stage": "COMPLETE_PHASE1_AWAITING_REVIEW",
+  "cnn_training_started": false,
+  "holdout_scored": false,
+  "images": 1690,
+  "waveform_parents": 338,
+  "overlap_checks": 120,
+  "all_overlap_checks_zero": true
+}

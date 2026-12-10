@@ -1,0 +1,10 @@
+{
+  "draws": 5000,
+  "seed": 42,
+  "confidence": 0.95,
+  "resampling_unit": "waveform group",
+  "method": "Unstratified matched cluster bootstrap, percentile intervals; same draws for every model within endpoint/level",
+  "multiplicity": "Holm across ten waveform McNemar pairs separately for holdout (primary) and development (secondary); bootstrap difference intervals unadjusted descriptive",
+  "perfect_accuracy": "Empirical bootstrap can degenerate to [1,1]; additional Wilson binomial reference interval reported under an independent-Bernoulli-capture assumption; sessions/specimens unverified",
+  "fold_dependence": "Overlapping CV training sets and validation-guided checkpoint choice preclude independent-repetition or untouched nested-CV claims"
+}

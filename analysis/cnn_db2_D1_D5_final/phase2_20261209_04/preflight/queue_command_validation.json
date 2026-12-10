@@ -1,0 +1,87 @@
+[
+  {
+    "job": "small_cnn_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_frozen_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_finetuned_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "vgg16_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "resnet50_head_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "resnet50_corrected_cv",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "small_cnn_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_frozen_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_finetuned_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "vgg16_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "resnet50_head_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "resnet50_corrected_final",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "small_cnn_holdout",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_frozen_holdout",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "mobilenetv3_small_finetuned_holdout",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "vgg16_holdout",
+    "command_parsed": true,
+    "executed_training": false
+  },
+  {
+    "job": "resnet50_corrected_holdout",
+    "command_parsed": true,
+    "executed_training": false
+  }
+]

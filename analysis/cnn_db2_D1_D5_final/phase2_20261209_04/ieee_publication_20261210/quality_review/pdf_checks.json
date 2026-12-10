@@ -1,0 +1,772 @@
+[
+  {
+    "pdf": "figures\\single_column\\development_oof_image_roc.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_image_precision_recall.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_image_reliability.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_image_accuracy_intervals.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_image_confusion.pdf",
+    "width_inches": 3.5,
+    "height_inches": 8.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_waveform_roc.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_waveform_precision_recall.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_waveform_reliability.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_waveform_accuracy_intervals.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\development_oof_waveform_confusion.pdf",
+    "width_inches": 3.5,
+    "height_inches": 8.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_image_roc.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_image_precision_recall.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_image_reliability.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_image_accuracy_intervals.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_image_confusion.pdf",
+    "width_inches": 3.5,
+    "height_inches": 8.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_waveform_roc.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_waveform_precision_recall.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_waveform_reliability.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_waveform_accuracy_intervals.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_waveform_confusion.pdf",
+    "width_inches": 3.5,
+    "height_inches": 8.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\small_cnn_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\mobilenetv3_small_frozen_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\mobilenetv3_small_finetuned_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\vgg16_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\resnet50_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\resnet50_head_learning_curves.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\holdout_detail_level_accuracy.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\representative_scalograms.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\training_augmentation_examples.pdf",
+    "width_inches": 3.5,
+    "height_inches": 4.3000000847710504,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\experimental_workflow.pdf",
+    "width_inches": 3.5,
+    "height_inches": 7.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\table_development_oof_image_performance.pdf",
+    "width_inches": 3.5,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\table_development_oof_waveform_performance.pdf",
+    "width_inches": 3.5,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\table_holdout_image_performance.pdf",
+    "width_inches": 3.5,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\table_holdout_waveform_performance.pdf",
+    "width_inches": 3.5,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\single_column\\table_holdout_calibration.pdf",
+    "width_inches": 3.5,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_image_roc.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_image_precision_recall.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_image_reliability.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_image_accuracy_intervals.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_image_confusion.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_waveform_roc.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_waveform_precision_recall.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_waveform_reliability.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_waveform_accuracy_intervals.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\development_oof_waveform_confusion.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_image_roc.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_image_precision_recall.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_image_reliability.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_image_accuracy_intervals.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_image_confusion.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_waveform_roc.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_waveform_precision_recall.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_waveform_reliability.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_waveform_accuracy_intervals.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_waveform_confusion.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\small_cnn_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\mobilenetv3_small_frozen_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\mobilenetv3_small_finetuned_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\vgg16_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\resnet50_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\resnet50_head_learning_curves.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\holdout_detail_level_accuracy.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.600000169542101,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\representative_scalograms.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 6.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\training_augmentation_examples.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\experimental_workflow.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\table_development_oof_image_performance.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\table_development_oof_waveform_performance.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\table_holdout_image_performance.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\table_holdout_waveform_performance.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  },
+  {
+    "pdf": "figures\\double_column\\table_holdout_calibration.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 2.0999999576144748,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "pdf_rendered": true
+  }
+]

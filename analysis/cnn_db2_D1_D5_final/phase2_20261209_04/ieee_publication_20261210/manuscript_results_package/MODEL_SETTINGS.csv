@@ -1,0 +1,7 @@
+model,batch_size,learning_rate,epoch_limit,patience,dropout,effective_head_l2
+Small CNN,16,0.001,50,10,0.3,0.0001
+MobileNet frozen,8,0.001,30,6,0.2,0.0001
+MobileNet fine-tuned,8,3e-05,20,6,0.2,0.0001
+VGG16,2,1e-05,50,10,0.5,0
+ResNet50 head,2,0.001,25,8,0.3,0.0001
+ResNet50,2,1e-05,35,8,0.3,0.0001

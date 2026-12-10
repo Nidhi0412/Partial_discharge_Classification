@@ -1,0 +1,13 @@
+﻿Risk,Implemented safeguard,Evidence / limit
+Children of one waveform split across partitions,Group by common-grid parent identity; keep D1–D5 together,Frozen parent/image/split manifests; one validation fold per development parent
+Duplicate raw or rendered content across boundaries,120 checks over eight identity/hash fields,All zero in leakage_verification.json; exact-hash checks do not establish independent sessions
+Changed data or split after preparation,Frozen split hash and per-image hash checks; supervisor checks evidence/source hashes,load_splits(); verify_plan()
+Augmentation leaking into evaluation,Augmentation requires training membership; inference loader sets training=False,make_dataset(); make_transform()
+Holdout-driven early stopping or checkpoint choice,Select using development validation loss only,train_one(); recovery_callback()
+Final fit using holdout members,Final 216/55 parent allocation drawn exclusively from development; eight final-boundary checks,Frozen final_fit_membership.csv; no holdout overlap
+Holdout-driven model/threshold revision,Predeclare all five final configurations and threshold 0.5; freeze final checkpoints before scoring,plan.json; one evaluation directory per final fit; no automatic holdout retry
+Reuse of old task checkpoints,Fresh random/ImageNet initialization; warm starts restricted to matching new stage/fold,Model/split/purpose/completion/checkpoint hash validation
+Cross-record fitted preprocessing,Fixed physical preprocessing and within-image normalization,No cohort-fitted preprocessing statistics or holdout-driven adjustment
+Image metadata shortcuts,"Render coefficient arrays directly without axes, titles, labels or color bars","image_from_values(); metadata remains in manifests, not pixel input"
+Concurrent fits / nonfinite data / resource failure,"Project process lock, finite-value checks, per-batch resource guards",1.5 GiB RAM and 5 GiB disk reserves; failed non-resource jobs stop
+Confusing derived image count with independent observations,Waveform aggregation and planned waveform-group resampling,338 waveform parents; independence across specimens/sessions unverified

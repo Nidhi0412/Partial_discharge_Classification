@@ -1,0 +1,111 @@
+{
+  "generated_utc": "2026-12-09T09:16:24.690014+00:00",
+  "status": "Methodology draft; dataset verified; full training/statistics not yet complete",
+  "active_batch": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\analysis\\cnn_db2_D1_D5_final\\phase2_20261209_04",
+  "split_sha256": "4ec6f1aaf5040a811c80f74f60f27e6bf50d4a35a6b334f33588d5781f2dae09",
+  "sources": {
+    "S1": {
+      "title": "Source recovery and grouping",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\prepare_waveform_grouped_recovery.py",
+      "sha256": "48f65ee81a30d6c050550ecf6daffffd21a985ba905257bdd7ca5bf1d9b7f96f",
+      "locator": "read_capture (line 27); prepare_parents (38); partition (95); render (104); verify (152); shortcuts (180)"
+    },
+    "S2": {
+      "title": "Common physical grid and baseline",
+      "path": "D:\\Nidhiiiiii\\mg-pd-robustness-study\\study_workflow\\signal_pipeline.py",
+      "sha256": "d2490094051d66594322ca2278aa52f19dcbdbe6c1b65ddf88248216914073d3",
+      "locator": "grid (13); center_baseline (32); anti_alias_coefficients (43); common_sample (49)"
+    },
+    "S3": {
+      "title": "DWT\u2013CWT transformation and rendering",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\wavelet_pipeline.py",
+      "sha256": "1718d8ee0fd7608fd8c8159686e60b6e287618ba644891c9457961f3742b26b8",
+      "locator": "transform (42); image_from_values (77); installed wavedec default is symmetric"
+    },
+    "S4": {
+      "title": "Split construction and loading",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\dataset_manifest.py",
+      "sha256": "76ae4157ab5bcf6105afcc639d2666cfd4e5f0bee7c91f81af77bdbbff802697",
+      "locator": "assign_groups (90); validate_split (139); load_splits (248)"
+    },
+    "S5": {
+      "title": "CNN construction, optimization and evaluation",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\training_pipeline.py",
+      "sha256": "ab63df07817ccc20778469e56bfad65e6d40c23330d42261b9099a929ffd3d58",
+      "locator": "build_model (48); configure_loaded_backbone (114); make_dataset (140); recording_predictions (242); train_one (324); run_training (395); evaluate_run (544)"
+    },
+    "S6": {
+      "title": "Composed augmentation and provenance",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\scalogram_augmentation.py",
+      "sha256": "42d2cb7996ed4e350992cf74b55e7aa27394948954afb643387f4f88501138c2",
+      "locator": "compose (56); save_example (105); make_transform (136)"
+    },
+    "S7": {
+      "title": "Resources, locking and epoch recovery",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\training_safety.py",
+      "sha256": "fa3a352ca24bdf7a86042ea29e8ce6bf9ac84531e999ad9312a2bf36c5dacc0a",
+      "locator": "check_resources (49); training_lock (69); recovery_callback (101)"
+    },
+    "S8": {
+      "title": "Approved current-study supervisor",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\run_db2_phase2.py",
+      "sha256": "94e73d3c00ac886d8d7965f953a8f986cf570776c536bb0c115ed7d559d5f747",
+      "locator": "prepare (71); preflight (142); validate_outputs (285); supervise (310); plan/configuration records"
+    },
+    "S9": {
+      "title": "Classification figures and calibration convention",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\code\\training_artifacts.py",
+      "sha256": "0c876f7c4c9094e41629ce9ee710bca61b915e69fb450901f23b50c4789c5d52",
+      "locator": "export_figures (7); see also code/compare_oof_models.py ece()"
+    },
+    "E1": {
+      "title": "Verified local dataset evidence",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\analysis\\cnn_db2_D1_D5_final\\local_rebuild_20261209_v3\\dataset_preparation\\dataset_integrity.json",
+      "sha256": "6dbb7ccbd426563a3980389c210d03c765d4ff16630050334ef5c6368deff726",
+      "locator": "Links and SHA-256 for local raw/image/split evidence; FINAL_VERIFICATION.json at parent run root"
+    },
+    "E2": {
+      "title": "Historical split reconstruction record",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\analysis\\cnn_db2_D1_D5_final\\local_rebuild_20261209_v3\\dataset_preparation\\split_reconstruction.json",
+      "sha256": "f06f5f4b0143a8baf11386ecad704676b2f06f048a8b28e26305a4bbba4bc741",
+      "locator": "Original manifest unavailable; exact inventory order and seeds preserved"
+    },
+    "E3": {
+      "title": "Frozen active training plan",
+      "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\analysis\\cnn_db2_D1_D5_final\\phase2_20261209_04\\plan.json",
+      "sha256": "ed31a32bc624ed3fb93602a52c3f152de52655c0a3c2eb5603f2aa12a9611a6d",
+      "locator": "Settings, code/data hashes, final membership and planned statistics"
+    }
+  },
+  "table_count": 12,
+  "tables": [
+    "Table 1. Source exclusions and final image counts",
+    "Table 2. Frozen waveform and image preprocessing",
+    "Table 3. Development and locked-holdout composition",
+    "Table 4. Binary labels and natural class imbalance",
+    "Table 5. Frozen fold-wise training and validation sizes",
+    "Table 6. Model-specific initialization and input transformations",
+    "Table 7. Frozen model-specific optimization settings",
+    "Table 8. Verified parameter counts at each training stage",
+    "Table 9. Exact composed training augmentation",
+    "Table 10. Safeguards, implementation evidence and interpretation",
+    "Table 11. Evaluation and statistical reporting status",
+    "Appendix. Code and evidence map"
+  ],
+  "queue_snapshot": {
+    "status": "RUNNING",
+    "updated_utc": "2026-12-09T09:16:20.886705+00:00",
+    "supervisor_pid": 13516,
+    "job": "vgg16_cv",
+    "child_pid": 24936,
+    "log": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\analysis\\cnn_db2_D1_D5_final\\phase2_20261209_04\\logs\\vgg16_cv_1796803649.log",
+    "attempt": 1,
+    "available_ram_gib": 2.73797607421875,
+    "completed_jobs": 3,
+    "total_jobs": 17
+  },
+  "outputs_sha256": {
+    "METHODOLOGY_DRAFT.html": "fc9802412b68d8fef6a8de38392fc3b757173c4d7c2e7a205c41358f2cd019d7",
+    "METHODOLOGY_DRAFT.md": "e069e215c8bc11dc6204c5e49235738f084a3454943ca6dcee93bb37b676b413"
+  }
+}

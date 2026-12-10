@@ -1,0 +1,10 @@
+﻿Output,Fixed definition / policy,Implementation or execution status
+Waveform probability,Arithmetic mean over exactly D1–D5; threshold 0.5,Mean aggregation in trainer; D1–D5 completeness checked by supervisor
+Pooled development outputs,"1,355 images and 271 parents per model",Available for completed three configurations; remaining models running/queued
+Basic classification metrics,"Accuracy, ROC-AUC, per-class precision/recall/F1, macro metrics, sensitivity/specificity, confusion counts",Implemented in base trainer
+Balanced/weighted/PR/calibration summaries,"Balanced accuracy, weighted F1, average precision, Brier score; ECE below",Required reporting stage remains pending
+ECE,"10 equal-width bins of predicted-class confidence max(p,1−p) on [0.5,1]",Existing comparison-code convention; new-study exports pending
+Locked holdout,"335 images and 67 parents per final configuration, evaluated once",Queued after all development/final stages; not yet scored
+Accuracy uncertainty,"5,000 group-bootstrap draws, seed 42, 95% percentile interval",Existing holdout trainer supports recording/group accuracy bootstrap; execution pending
+ROC-AUC and paired uncertainty,Matched waveform-group bootstrap; retain all five images within sampled groups,Declared broader reporting policy; new implementation/results pending
+Paired classification tests,Waveform-level exact McNemar; Holm adjustment over ten pairs per declared endpoint,Declared policy; new implementation/results pending

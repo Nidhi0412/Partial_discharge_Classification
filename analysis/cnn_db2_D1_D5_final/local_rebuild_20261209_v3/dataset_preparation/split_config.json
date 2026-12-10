@@ -1,0 +1,12 @@
+{
+  "group_by": "group_id",
+  "split_sha256": "4ec6f1aaf5040a811c80f74f60f27e6bf50d4a35a6b334f33588d5781f2dae09",
+  "folds": 5,
+  "source_manifest_sha256": "3d6d9795c0ba296b450cb676c9ec8004303e40e991b3334d1fd28846aa08da37",
+  "class_names": [
+    "Nomex",
+    "Teflon"
+  ],
+  "note": "Deterministically reconstructed historical seeds/algorithm; original computer manifest unavailable for direct comparison. Frozen for every model.",
+  "reconstruction_record": "split_reconstruction.json"
+}

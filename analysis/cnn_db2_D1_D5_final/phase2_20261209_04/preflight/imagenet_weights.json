@@ -1,0 +1,20 @@
+[
+  {
+    "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\runtime_cache\\keras\\models\\vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5",
+    "md5": "6d6bbae143d832006294945121d1f1fc",
+    "bytes": 58889256,
+    "origin": "https://storage.googleapis.com/tensorflow/keras-applications/vgg16/vgg16_weights_tf_dim_ordering_tf_kernels_notop.h5"
+  },
+  {
+    "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\runtime_cache\\keras\\models\\resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5",
+    "md5": "4d473c1dd8becc155b73f8504c6f6626",
+    "bytes": 94765736,
+    "origin": "https://storage.googleapis.com/tensorflow/keras-applications/resnet/resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5"
+  },
+  {
+    "path": "D:\\Nidhiiiiii\\Partial_discharge_Classification_minimal\\Partial_discharge_Classification_minimal\\runtime_cache\\keras\\models\\weights_mobilenet_v3_small_224_1.0_float_no_top_v2.h5",
+    "md5": "d3e8ec802a04aa4fc771ee12a9a9b836",
+    "sha256": "002803a73df2ab65425267ee2082d1ec213b6aa9716f19ac1a1ed5361239c5f6",
+    "origin": "https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v3/weights_mobilenet_v3_small_224_1.0_float_no_top_v2.h5"
+  }
+]

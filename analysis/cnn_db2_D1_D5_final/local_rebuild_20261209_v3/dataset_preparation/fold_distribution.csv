@@ -1,0 +1,16 @@
+fold,material,training_waveforms,validation_waveforms,training_images,validation_images
+1,All,217,54,1085,270
+1,Nomex,94,24,470,120
+1,Teflon,123,30,615,150
+2,All,217,54,1085,270
+2,Nomex,94,24,470,120
+2,Teflon,123,30,615,150
+3,All,217,54,1085,270
+3,Nomex,95,23,475,115
+3,Teflon,122,31,610,155
+4,All,216,55,1080,275
+4,Nomex,94,24,470,120
+4,Teflon,122,31,610,155
+5,All,217,54,1085,270
+5,Nomex,95,23,475,115
+5,Teflon,122,31,610,155

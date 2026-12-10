@@ -1,0 +1,574 @@
+[
+  {
+    "figure": "development_oof_image_roc",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_precision_recall",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_reliability",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_accuracy_intervals",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_confusion",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 8.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_roc",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_precision_recall",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_reliability",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_accuracy_intervals",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_image_confusion",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_roc",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_precision_recall",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_reliability",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_accuracy_intervals",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_confusion",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 8.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_roc",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_precision_recall",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_reliability",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_accuracy_intervals",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "development_oof_waveform_confusion",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_roc",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_precision_recall",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_reliability",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_accuracy_intervals",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_confusion",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 8.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_roc",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_precision_recall",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_reliability",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_accuracy_intervals",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_image_confusion",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_roc",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_precision_recall",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_reliability",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_accuracy_intervals",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_confusion",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 8.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_roc",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_precision_recall",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_reliability",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_accuracy_intervals",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_waveform_confusion",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "small_cnn_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "small_cnn_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "mobilenetv3_small_frozen_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "mobilenetv3_small_frozen_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "mobilenetv3_small_finetuned_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "mobilenetv3_small_finetuned_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "vgg16_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "vgg16_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "resnet50_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "resnet50_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "resnet50_head_learning_curves",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "resnet50_head_learning_curves",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.2,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_detail_level_accuracy",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "holdout_detail_level_accuracy",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 3.6,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "representative_scalograms",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 5.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "training_augmentation_examples",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 4.3,
+    "clipped_text": [],
+    "text_overlap_candidates": [],
+    "excluded_nonrendered_axes_off_ticks": [
+      "0",
+      "50",
+      "100",
+      "150",
+      "200",
+      "0",
+      "50",
+      "100",
+      "150",
+      "200"
+    ]
+  },
+  {
+    "figure": "experimental_workflow",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 7.0,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "representative_scalograms",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 6.0,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "training_augmentation_examples",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.5,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "experimental_workflow",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 4.7,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_development_oof_image_performance",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_development_oof_image_performance",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_development_oof_waveform_performance",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_development_oof_waveform_performance",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_image_performance",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_image_performance",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_waveform_performance",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_waveform_performance",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_calibration",
+    "column": "single_column",
+    "width_inches": 3.5,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  },
+  {
+    "figure": "table_holdout_calibration",
+    "column": "double_column",
+    "width_inches": 7.16,
+    "height_inches": 2.1,
+    "clipped_text": [],
+    "text_overlap_candidates": []
+  }
+]

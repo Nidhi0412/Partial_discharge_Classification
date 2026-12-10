@@ -1,0 +1,5 @@
+﻿Order,Operation,Implemented sampling / intensity
+1,Horizontal image shift,Integer displacement ±1…6 columns at width 224; maximum fraction 0.03; nearest-border filling; no wrap
+2,Row-band mask,"Random width 1…33 rows (maximum fraction 0.15), random valid position; RGB zero fill"
+3,Column-band mask,"Random width 1…33 columns (maximum fraction 0.15), random valid position; RGB zero fill"
+4,Scaled pixel perturbation,"Independent Gaussian draw with standard deviation 0.05, multiplied by absolute current RGB intensity; clip to [0,1]"

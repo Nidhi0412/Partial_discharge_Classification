@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "pairs": {
+    "1": {
+      "train_vs_validation": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "train_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "validation_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      }
+    },
+    "2": {
+      "train_vs_validation": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "train_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "validation_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      }
+    },
+    "3": {
+      "train_vs_validation": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "train_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "validation_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      }
+    },
+    "4": {
+      "train_vs_validation": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "train_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "validation_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      }
+    },
+    "5": {
+      "train_vs_validation": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "train_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      },
+      "validation_vs_test": {
+        "recording_id": 0,
+        "source_csv_sha256": 0,
+        "ch1_sha256": 0,
+        "common_grid_sha256": 0,
+        "group_id": 0,
+        "image_id": 0,
+        "image_sha256": 0,
+        "decoded_pixel_sha256": 0
+      }
+    }
+  },
+  "each_parent_has_five_images": true,
+  "all_children_follow_parent": true,
+  "every_development_parent_validated_once": true,
+  "holdout_absent_from_development": true,
+  "augmentation_materialized": false,
+  "reconstruction_documented": true,
+  "original_computer_manifest_directly_compared": false,
+  "near_candidate_count": 0,
+  "near_screen": "Absolute cosine >= 0.995, centered common-grid traces, zero lag; diagnostic only"
+}

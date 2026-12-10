@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "unique_waveforms": 338,
+  "unique_representation_B_images": 1690,
+  "expanded_split_rows": 8450,
+  "png_and_decoded_pixel_hashes_rechecked": 1690,
+  "deliverable_hashes_verified": 30,
+  "zero_overlap_checks": 120,
+  "validation_membership_once": true,
+  "holdout_images": 335,
+  "same_holdout_all_folds": true,
+  "folds": [
+    {
+      "fold": 1,
+      "training_waveforms": 217,
+      "validation_waveforms": 54,
+      "training_images": 1085,
+      "validation_images": 270
+    },
+    {
+      "fold": 2,
+      "training_waveforms": 217,
+      "validation_waveforms": 54,
+      "training_images": 1085,
+      "validation_images": 270
+    },
+    {
+      "fold": 3,
+      "training_waveforms": 217,
+      "validation_waveforms": 54,
+      "training_images": 1085,
+      "validation_images": 270
+    },
+    {
+      "fold": 4,
+      "training_waveforms": 216,
+      "validation_waveforms": 55,
+      "training_images": 1080,
+      "validation_images": 275
+    },
+    {
+      "fold": 5,
+      "training_waveforms": 217,
+      "validation_waveforms": 54,
+      "training_images": 1085,
+      "validation_images": 270
+    }
+  ],
+  "representative_figures_visually_reviewed": true,
+  "cnn_training_started": false,
+  "holdout_scored": false,
+  "split_sha256": "4ec6f1aaf5040a811c80f74f60f27e6bf50d4a35a6b334f33588d5781f2dae09"
+}

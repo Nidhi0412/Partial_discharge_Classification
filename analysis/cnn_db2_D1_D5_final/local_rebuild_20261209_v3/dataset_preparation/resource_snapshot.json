@@ -1,0 +1,12 @@
+{
+  "free_disk_gib": 879.4165420532227,
+  "free_ram_gib": 5.492698669433594,
+  "logical_cpus": 12,
+  "nvidia_smi": "NVIDIA GeForce GT 710, 2048 MiB, 1538 MiB",
+  "tensorflow": "2.21.0",
+  "physical_gpus": [],
+  "checkpoint_recovery": "Existing transactional epoch/model/optimizer recovery retained; no fit/resume executed",
+  "training_lock": "Acquired throughout rebuild; released on exit",
+  "minimum_training_ram_reserve_gib": 1.5,
+  "imagenet_readiness": "Verify official pretrained files before Phase 2; no prior PD checkpoints"
+}

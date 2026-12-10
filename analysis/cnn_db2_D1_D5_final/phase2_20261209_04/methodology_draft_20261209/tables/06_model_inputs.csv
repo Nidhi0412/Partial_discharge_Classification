@@ -1,0 +1,6 @@
+﻿Configuration,Fresh initialization / warm-start dependency,CNN input transformation
+Small CNN,Fresh random weights per fold/final fit,RGB / 255
+Frozen MobileNetV3-Small,Fresh ImageNet backbone and new task head,"RGB / 255, then in-model 2x−1"
+Fine-tuned MobileNetV3-Small,New matching frozen-stage checkpoint,Same as frozen MobileNet
+Fine-tuned VGG16,Fresh ImageNet backbone and new task head,Historical RGB / 255 profile
+Corrected ResNet50,"Fresh ImageNet head stage, then new matching head checkpoint","RGB / 255, augmentation, then official ResNet50 preprocessing"

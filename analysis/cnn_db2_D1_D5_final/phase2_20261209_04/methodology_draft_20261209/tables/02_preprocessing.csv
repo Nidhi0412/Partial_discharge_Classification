@@ -1,0 +1,16 @@
+﻿Parameter,Implemented setting
+Input channel,CH1
+Target sample rate / interval,1.25 GS/s / 0.8 ns
+Analysis interval,"[−1.5, +2.0) microseconds; 4,375 samples"
+Baseline correction,"Subtract within-record median over [−1.0, −0.5) microseconds"
+Downsampling,"Ratio 2 only when needed; 81-tap Kaiser FIR, beta 8.6; real context required"
+Sources already at 1.25 GS/s,Aligned sample selection; identity filter
+DWT / depth / extension,db2 / depth 5 / symmetric extension
+Selected coefficients,"True D1, D2, D3, D4 and D5"
+CWT / scales,Real Morlet (morl); integer scales 2–127 inclusive
+Coefficient representation,"Absolute CWT magnitude, not squared energy"
+Normalization,Min–max normalization separately for each coefficient image
+Rendering,"Jet RGB, no axes/titles/legends/color bars; bilinear resize to 224×224"
+CNN decoding,224×224 RGB float32 / 255; nearest resize retained in loader
+Wavelet denoising,Disabled
+Selected images per parent,Five: one each from D1–D5

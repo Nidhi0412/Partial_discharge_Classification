@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "primary_model_folds": 25,
+  "auxiliary_head_folds": 5,
+  "final_fit_stages": 6,
+  "holdout_evaluations": 5,
+  "source_and_dataset_hashes_match": true,
+  "prediction_files_sha256": {
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\small_cnn\\cv\\oof_predictions.csv": "b05d75524eecc6c590ce22f012e072f22848470580ddb7fb0d3d7b847b1ddd62",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\small_cnn\\final\\holdout_evaluation\\predictions.csv": "0317c541069bd2f8d3203af7e6d9522133278b60c894d30bf06d44f9ac308a74",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_frozen\\cv\\oof_predictions.csv": "2121e0ee0c4ff399e4b0113957a6dd219293204f9a6d53b9f0b131d00fd7c795",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_frozen\\final\\holdout_evaluation\\predictions.csv": "c038991fb7a404d204b4e5514a59fa03489f6a2ac59ae77014f903ddd7babbbe",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_finetuned\\cv\\oof_predictions.csv": "f16606b90e16323dfabb2e837588984b5679e018c9fcabb640f5601120397b8c",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\mobilenetv3_small_finetuned\\final\\holdout_evaluation\\predictions.csv": "b4c246e6ea4e0dfa638b0471a5a369a6e1869356e80b394fa5c574ffd4fcc96c",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\vgg16\\cv\\oof_predictions.csv": "f2da0a192066fc664bb14c3b5e9e84914b7f477df0ba7e395fe28f439d612ea2",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\vgg16\\final\\holdout_evaluation\\predictions.csv": "aaa9d70a4da3b6709aede9e8ec409acc47b8a7482f6aa6b895eccc1d71e6fa8d",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\resnet50_corrected\\cv\\oof_predictions.csv": "8cb89865878793703b4bd165c6aa6ea95f650839fb761ce1c3e414af4807de33",
+    "D:\\Nidhiiiiii\\pd2_20261209_04\\resnet50_corrected\\final\\holdout_evaluation\\predictions.csv": "61fd86706fe7b9658862dc5636067f401995a3adbca2d880641f53cca872e700"
+  },
+  "final_checkpoint_freeze_precedes_holdout": true,
+  "cnn_fit_or_predict_called": false
+}

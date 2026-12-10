@@ -1,0 +1,13 @@
+﻿ID,Evidence,File,Functions / scope
+S1,Source recovery and grouping,code\prepare_waveform_grouped_recovery.py,read_capture (line 27); prepare_parents (38); partition (95); render (104); verify (152); shortcuts (180)
+S2,Common physical grid and baseline,D:\Nidhiiiiii\mg-pd-robustness-study\study_workflow\signal_pipeline.py,grid (13); center_baseline (32); anti_alias_coefficients (43); common_sample (49)
+S3,DWT–CWT transformation and rendering,code\wavelet_pipeline.py,transform (42); image_from_values (77); installed wavedec default is symmetric
+S4,Split construction and loading,code\dataset_manifest.py,assign_groups (90); validate_split (139); load_splits (248)
+S5,"CNN construction, optimization and evaluation",code\training_pipeline.py,build_model (48); configure_loaded_backbone (114); make_dataset (140); recording_predictions (242); train_one (324); run_training (395); evaluate_run (544)
+S6,Composed augmentation and provenance,code\scalogram_augmentation.py,compose (56); save_example (105); make_transform (136)
+S7,"Resources, locking and epoch recovery",code\training_safety.py,check_resources (49); training_lock (69); recovery_callback (101)
+S8,Approved current-study supervisor,code\run_db2_phase2.py,prepare (71); preflight (142); validate_outputs (285); supervise (310); plan/configuration records
+S9,Classification figures and calibration convention,code\training_artifacts.py,export_figures (7); see also code/compare_oof_models.py ece()
+E1,Verified local dataset evidence,analysis\cnn_db2_D1_D5_final\local_rebuild_20261209_v3\dataset_preparation\dataset_integrity.json,Links and SHA-256 for local raw/image/split evidence; FINAL_VERIFICATION.json at parent run root
+E2,Historical split reconstruction record,analysis\cnn_db2_D1_D5_final\local_rebuild_20261209_v3\dataset_preparation\split_reconstruction.json,Original manifest unavailable; exact inventory order and seeds preserved
+E3,Frozen active training plan,analysis\cnn_db2_D1_D5_final\phase2_20261209_04\plan.json,"Settings, code/data hashes, final membership and planned statistics"

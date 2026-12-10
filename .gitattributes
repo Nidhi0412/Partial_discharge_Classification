@@ -1,2 +1,11 @@
 runs/primary_png_20261104_01/vgg16_final/best.keras filter=lfs diff=lfs merge=lfs -text
 runs/resnet50_corrected_20261105_01/resnet50_finetune_final/best.keras filter=lfs diff=lfs merge=lfs -text
+
+# Preserve exact bytes of hash-audited study artifacts and reporting sources.
+analysis/cnn_db2_D1_D5_final/phase2_20261209_04/** -text
+analysis/cnn_db2_D1_D5_final/local_rebuild_20261209_v3/** -text
+code/rebuild_db2_phase1.py -text
+code/run_db2_phase2.py -text
+code/build_db2_results_package.py -text
+code/build_ieee_publication.py -text
+code/finalize_ieee_publication.py -text

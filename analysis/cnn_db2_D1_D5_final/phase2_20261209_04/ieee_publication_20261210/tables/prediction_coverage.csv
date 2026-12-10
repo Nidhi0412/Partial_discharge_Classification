@@ -1,0 +1,11 @@
+model,scope,images,waveforms,exact_D1_D5_per_waveform
+small_cnn,development_oof,1355,271,True
+small_cnn,holdout,335,67,True
+mobilenetv3_small_frozen,development_oof,1355,271,True
+mobilenetv3_small_frozen,holdout,335,67,True
+mobilenetv3_small_finetuned,development_oof,1355,271,True
+mobilenetv3_small_finetuned,holdout,335,67,True
+vgg16,development_oof,1355,271,True
+vgg16,holdout,335,67,True
+resnet50_corrected,development_oof,1355,271,True
+resnet50_corrected,holdout,335,67,True

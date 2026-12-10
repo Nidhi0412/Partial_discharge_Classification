@@ -1,0 +1,35 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796860548.848790   24996 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796860551.213562   24996 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:From D:\Nidhiiiiii\Partial_discharge_Classification_minimal\Partial_discharge_Classification_minimal\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+Epoch 1/35
+540/540 - 150s - 278ms/step - accuracy: 0.7620 - loss: 0.4837 - val_accuracy: 0.8109 - val_loss: 0.4315
+Epoch 2/35
+540/540 - 144s - 267ms/step - accuracy: 0.7889 - loss: 0.4329 - val_accuracy: 0.8109 - val_loss: 0.3744
+Epoch 3/35
+540/540 - 144s - 267ms/step - accuracy: 0.8185 - loss: 0.3844 - val_accuracy: 0.8436 - val_loss: 0.3442
+Epoch 4/35
+540/540 - 144s - 266ms/step - accuracy: 0.8370 - loss: 0.3537 - val_accuracy: 0.8291 - val_loss: 0.3397
+Epoch 5/35
+540/540 - 143s - 265ms/step - accuracy: 0.8620 - loss: 0.3247 - val_accuracy: 0.8545 - val_loss: 0.3287
+Epoch 6/35
+540/540 - 143s - 265ms/step - accuracy: 0.8593 - loss: 0.3143 - val_accuracy: 0.8836 - val_loss: 0.2504
+Epoch 7/35
+540/540 - 144s - 267ms/step - accuracy: 0.8472 - loss: 0.3277 - val_accuracy: 0.8582 - val_loss: 0.3364
+Epoch 8/35
+540/540 - 143s - 265ms/step - accuracy: 0.8537 - loss: 0.3152 - val_accuracy: 0.8764 - val_loss: 0.2726
+Epoch 9/35
+540/540 - 142s - 264ms/step - accuracy: 0.8685 - loss: 0.2914 - val_accuracy: 0.8982 - val_loss: 0.2929
+Epoch 10/35
+540/540 - 143s - 264ms/step - accuracy: 0.8843 - loss: 0.2670 - val_accuracy: 0.8473 - val_loss: 0.4604
+Epoch 11/35
+540/540 - 143s - 265ms/step - accuracy: 0.8991 - loss: 0.2305 - val_accuracy: 0.9055 - val_loss: 0.2602
+Epoch 12/35
+540/540 - 143s - 264ms/step - accuracy: 0.8991 - loss: 0.2218 - val_accuracy: 0.9018 - val_loss: 0.2612
+Epoch 13/35
+540/540 - 143s - 265ms/step - accuracy: 0.9111 - loss: 0.2031 - val_accuracy: 0.9018 - val_loss: 0.2622
+Epoch 14/35
+540/540 - 143s - 265ms/step - accuracy: 0.9222 - loss: 0.1943 - val_accuracy: 0.9018 - val_loss: 0.3015

@@ -1,0 +1,9 @@
+cell,partition,images,waveforms
+NF,development,400,80
+NF,holdout,100,20
+NP,development,190,38
+NP,holdout,45,9
+TF,development,370,74
+TF,holdout,90,18
+TP,development,395,79
+TP,holdout,100,20

@@ -1,0 +1,15 @@
+{
+  "reference_commit": "f47b513",
+  "historical_source_unchanged": true,
+  "holdout_seed": 42,
+  "fold_seed": 43,
+  "algorithm": "Original assign_groups by group_id; no seed search or rebalance",
+  "historical_aggregate_counts_match": true,
+  "same_order_repeat_same_assignments": true,
+  "input_order": "Exact historical hash-verified waveform_inventory.csv row order",
+  "reversed_input_order_diagnostic_changed_assignments": 87,
+  "original_manifest_available": false,
+  "original_manifest_direct_comparison": false,
+  "membership_sha256": "b7d3d453bd55c448cfc52e2cb5ab15f7ec16c6dbb64fb1b40ad380ec7f189c73",
+  "split_sha256": "4ec6f1aaf5040a811c80f74f60f27e6bf50d4a35a6b334f33588d5781f2dae09"
+}

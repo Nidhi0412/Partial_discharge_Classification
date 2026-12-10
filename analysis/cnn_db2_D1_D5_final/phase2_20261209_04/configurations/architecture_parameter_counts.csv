@@ -1,0 +1,7 @@
+model,total_parameters,trainable_parameters,non_trainable_parameters,top_level_layers,optimizer,loss,executed_backbone_trainability_matched
+small_cnn,23649,23649,0,10,Adam,binary_crossentropy,True
+mobilenetv3_small_frozen,939697,577,939120,6,Adam,binary_crossentropy,True
+mobilenetv3_small_finetuned,939697,347473,592224,6,Adam,binary_crossentropy,True
+vgg16,14715201,7079937,7635264,22,Adam,binary_crossentropy,True
+resnet50_head,23589761,2049,23587712,178,Adam,binary_crossentropy,True
+resnet50_corrected,23589761,14430721,9159040,178,Adam,binary_crossentropy,True

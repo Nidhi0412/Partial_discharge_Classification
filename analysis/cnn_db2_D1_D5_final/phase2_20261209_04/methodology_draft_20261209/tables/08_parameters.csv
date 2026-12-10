@@ -1,0 +1,7 @@
+﻿Model / stage,Total parameters,Trainable parameters,Non-trainable parameters
+Small CNN,23649,23649,0
+MobileNet frozen head,939697,577,939120
+MobileNet fine-tuning,939697,347473,592224
+VGG16 fine-tuning,14715201,7079937,7635264
+ResNet50 frozen head,23589761,2049,23587712
+ResNet50 corrected fine-tuning,23589761,14430721,9159040

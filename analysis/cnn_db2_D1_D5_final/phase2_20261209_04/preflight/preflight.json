@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "updated_utc": "2026-12-09T06:37:27.345141+00:00",
+  "tensorflow": "2.21.0",
+  "physical_gpus": [],
+  "resources": {
+    "available_ram_gib": 4.467166900634766,
+    "free_disk_gib": 879.3779907226562,
+    "logical_cpus": 12
+  },
+  "checkpoint_optimizer_reloaded_and_continued": true,
+  "preflight_epochs": 2,
+  "preflight_only_development_images": true,
+  "preflight_weights_reused_for_primary": false,
+  "real_augmentation_exports_passed": true,
+  "maximum_example_path_characters": 174,
+  "training_image_ids": [
+    "36fe85fab4f3ebd4518a2ad431354e640371349b22146dc0fabe0f9422bfc422_D1",
+    "36fe85fab4f3ebd4518a2ad431354e640371349b22146dc0fabe0f9422bfc422_D2",
+    "36fe85fab4f3ebd4518a2ad431354e640371349b22146dc0fabe0f9422bfc422_D3",
+    "36fe85fab4f3ebd4518a2ad431354e640371349b22146dc0fabe0f9422bfc422_D4",
+    "36fe85fab4f3ebd4518a2ad431354e640371349b22146dc0fabe0f9422bfc422_D5",
+    "3f23d7542666c65a098e34dd55ff5bf1ba67b2dcd69880f0995ab28cfe5f446d_D1",
+    "3f23d7542666c65a098e34dd55ff5bf1ba67b2dcd69880f0995ab28cfe5f446d_D2",
+    "3f23d7542666c65a098e34dd55ff5bf1ba67b2dcd69880f0995ab28cfe5f446d_D3",
+    "3f23d7542666c65a098e34dd55ff5bf1ba67b2dcd69880f0995ab28cfe5f446d_D4",
+    "3f23d7542666c65a098e34dd55ff5bf1ba67b2dcd69880f0995ab28cfe5f446d_D5"
+  ],
+  "validation_image_ids": [
+    "f4ce7d5fa4e535805157594e3369927bbb7503ef5424917b9e61610b69900325_D1",
+    "f4ce7d5fa4e535805157594e3369927bbb7503ef5424917b9e61610b69900325_D2",
+    "f4ce7d5fa4e535805157594e3369927bbb7503ef5424917b9e61610b69900325_D3",
+    "f4ce7d5fa4e535805157594e3369927bbb7503ef5424917b9e61610b69900325_D4",
+    "f4ce7d5fa4e535805157594e3369927bbb7503ef5424917b9e61610b69900325_D5",
+    "9d32b941f4f539e7148834c67efd634de9af5b33447e29ab7c825f0d2fef3c3c_D1",
+    "9d32b941f4f539e7148834c67efd634de9af5b33447e29ab7c825f0d2fef3c3c_D2",
+    "9d32b941f4f539e7148834c67efd634de9af5b33447e29ab7c825f0d2fef3c3c_D3",
+    "9d32b941f4f539e7148834c67efd634de9af5b33447e29ab7c825f0d2fef3c3c_D4",
+    "9d32b941f4f539e7148834c67efd634de9af5b33447e29ab7c825f0d2fef3c3c_D5"
+  ],
+  "architecture_parameter_counts": [
+    {
+      "model": "small_cnn",
+      "total_parameters": 23649,
+      "trainable_parameters": 23649,
+      "non_trainable_parameters": 0,
+      "top_level_layers": 10,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    },
+    {
+      "model": "mobilenetv3_small_frozen",
+      "total_parameters": 939697,
+      "trainable_parameters": 577,
+      "non_trainable_parameters": 939120,
+      "top_level_layers": 6,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    },
+    {
+      "model": "mobilenetv3_small_finetuned",
+      "total_parameters": 939697,
+      "trainable_parameters": 347473,
+      "non_trainable_parameters": 592224,
+      "top_level_layers": 6,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    },
+    {
+      "model": "vgg16",
+      "total_parameters": 14715201,
+      "trainable_parameters": 7079937,
+      "non_trainable_parameters": 7635264,
+      "top_level_layers": 22,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    },
+    {
+      "model": "resnet50_head",
+      "total_parameters": 23589761,
+      "trainable_parameters": 2049,
+      "non_trainable_parameters": 23587712,
+      "top_level_layers": 178,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    },
+    {
+      "model": "resnet50_corrected",
+      "total_parameters": 23589761,
+      "trainable_parameters": 14430721,
+      "non_trainable_parameters": 9159040,
+      "top_level_layers": 178,
+      "optimizer": "Adam",
+      "loss": "binary_crossentropy",
+      "executed_backbone_trainability_matched": true
+    }
+  ],
+  "holdout_scored": false
+}
