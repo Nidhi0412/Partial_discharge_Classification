@@ -1,0 +1,15 @@
+{
+  "mathematical_tests": 6,
+  "passed": true,
+  "features_recomputed": 3252,
+  "feature_values_byte_roundtrip_exact": true,
+  "simultaneous_families": {
+    "exploratory_A0": 16,
+    "exploratory_A1": 16,
+    "secondary_A2_other_wavelet": 12,
+    "secondary_A2_detail_log_energy": 40,
+    "secondary_A2_relative_energy": 40,
+    "primary_A2_db2": 4
+  },
+  "bootstrap_draws_shared_sha256": "f83aac0bb0235a4b2db594481d6a4a800d23860e92d716c0e2cb807d6df6b256"
+}

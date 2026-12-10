@@ -1,0 +1,5 @@
+Cell,N,Retention_min,Retention_median,Retention_max,Baseline_flags,Boundary_flags
+NP,38,0.8641,0.9624,0.9894,3,0
+NF,80,0.3642,0.6760,0.9064,48,1
+TP,79,0.3819,0.7214,0.9150,4,0
+TF,74,0.0198,0.5583,0.8820,27,0

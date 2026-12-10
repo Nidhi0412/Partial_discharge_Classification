@@ -1,0 +1,43 @@
+{
+  "class_name": "LogisticRegression",
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "fit_intercept": true,
+  "class_weight": null,
+  "threshold": 0.5,
+  "scaler": "StandardScaler fit on training membership only",
+  "targets": [
+    "material_Teflon_1",
+    "electrode_Pointed_1"
+  ],
+  "features": {
+    "F1": [
+      "log10_total_energy"
+    ],
+    "F2": [
+      "entropy"
+    ],
+    "F3": [
+      "log10_total_energy",
+      "entropy"
+    ],
+    "F4": [
+      "p_D1",
+      "p_D2",
+      "p_D3",
+      "p_D4",
+      "entropy"
+    ],
+    "F5": [
+      "log10_total_energy",
+      "p_D1",
+      "p_D2",
+      "p_D3",
+      "p_D4"
+    ]
+  },
+  "primary_metric": "balanced_accuracy",
+  "expected_fits": 200,
+  "no_holdout_scoring": true
+}

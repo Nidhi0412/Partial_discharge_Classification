@@ -1,0 +1,14 @@
+{
+  "identical": {
+    "descriptor_fold_mean_sd.csv": true,
+    "descriptor_fold_metrics.csv": true,
+    "descriptor_oof_predictions.csv": true,
+    "descriptor_pooled_metrics.csv": true,
+    "descriptor_vs_cnn_comparison.csv": true,
+    "fit_provenance.csv": true,
+    "material_vs_electrode_separability.csv": true,
+    "classifier_configurations.json": true
+  },
+  "successful_fits_per_run": 200,
+  "rerun_prediction_rows": 10840
+}

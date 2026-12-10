@@ -1,0 +1,310 @@
+[
+  {
+    "pdf": "figures/single_column/representative_waveform_comparison.pdf",
+    "width_inches": 3.5,
+    "height_inches": 7.399999830457899,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/material_electrode_interactions.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/relative_contrast_forest_plots.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/material_electrode_effect_heatmaps.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/wavelet_sensitivity_forest_plots.pdf",
+    "width_inches": 3.5,
+    "height_inches": 6.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/detail_level_energy_distributions.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/material_electrode_detail_heatmaps.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/wavelet_feature_performance_heatmap.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/descriptor_classifier_confusion_matrices.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.6999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/material_electrode_predictive_comparison.pdf",
+    "width_inches": 3.5,
+    "height_inches": 4.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/descriptor_cnn_comparison.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/fir_frequency_response.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/statistical_cnn_relationships.pdf",
+    "width_inches": 3.5,
+    "height_inches": 5.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/single_column/single_detail_vs_aggregation.pdf",
+    "width_inches": 3.5,
+    "height_inches": 3.8000000847710504,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/representative_waveform_comparison.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 5.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/material_electrode_interactions.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/relative_contrast_forest_plots.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/material_electrode_effect_heatmaps.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/wavelet_sensitivity_forest_plots.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/detail_level_energy_distributions.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/material_electrode_detail_heatmaps.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/wavelet_feature_performance_heatmap.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/descriptor_classifier_confusion_matrices.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/material_electrode_predictive_comparison.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 4.0,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/descriptor_cnn_comparison.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.5,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/fir_frequency_response.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/statistical_cnn_relationships.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.1999999152289496,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  },
+  {
+    "pdf": "figures/double_column/single_detail_vs_aggregation.pdf",
+    "width_inches": 7.160000271267361,
+    "height_inches": 3.8000000847710504,
+    "embedded_fonts": true,
+    "png_dpi": [
+      650.0114,
+      650.0114
+    ],
+    "rendered": true
+  }
+]

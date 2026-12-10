@@ -1,0 +1,19 @@
+{
+  "length": 81,
+  "kaiser_beta": 8.6,
+  "source_fs_hz": 2500000000.0,
+  "target_fs_hz": 1250000000.0,
+  "cutoff_hz": 625000000.0,
+  "cutoff_definition": "firwin cutoff=0.5 normalized to source Nyquist; half amplitude",
+  "linear_phase_delay_samples": 40,
+  "delay_ns": 16,
+  "implementation": "resample_poly centers FIR and crops verified real context; not uncompensated 16 ns shift",
+  "measured_db": {
+    "250000000.0": 7.662973611485035e-06,
+    "500000000.0": 0.0003452522425680903,
+    "625000000.0": -6.0205281345248185,
+    "749999999.9999999": -90.03777303365162,
+    "1000000000.0": -102.63694765483035
+  },
+  "invented_ripple_or_attenuation_specifications": false
+}

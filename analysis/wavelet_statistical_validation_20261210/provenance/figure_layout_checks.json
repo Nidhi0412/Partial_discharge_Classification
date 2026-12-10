@@ -1,0 +1,170 @@
+[
+  {
+    "figure": "representative_waveform_comparison",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_interactions",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "relative_contrast_forest_plots",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_effect_heatmaps",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "wavelet_sensitivity_forest_plots",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "detail_level_energy_distributions",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_detail_heatmaps",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "wavelet_feature_performance_heatmap",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "descriptor_classifier_confusion_matrices",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_predictive_comparison",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "descriptor_cnn_comparison",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "fir_frequency_response",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "statistical_cnn_relationships",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "single_detail_vs_aggregation",
+    "column": "single_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "representative_waveform_comparison",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_interactions",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "relative_contrast_forest_plots",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_effect_heatmaps",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "wavelet_sensitivity_forest_plots",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "detail_level_energy_distributions",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_detail_heatmaps",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "wavelet_feature_performance_heatmap",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "descriptor_classifier_confusion_matrices",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "material_electrode_predictive_comparison",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "descriptor_cnn_comparison",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "fir_frequency_response",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "statistical_cnn_relationships",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  },
+  {
+    "figure": "single_detail_vs_aggregation",
+    "column": "double_column",
+    "clipped_text": [],
+    "overlap_candidates": []
+  }
+]

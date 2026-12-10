@@ -1,0 +1,9 @@
+Wavelet,Descriptor,M,G,Dominance
+db1,log10_total_energy,1.1317,0.2566,True
+db1,entropy,-0.2263,-0.1109,True
+db2,log10_total_energy,1.1299,0.2560,True
+db2,entropy,-0.1874,-0.1762,False
+db3,log10_total_energy,1.1303,0.2567,True
+db3,entropy,-0.1001,-0.1809,False
+db4,log10_total_energy,1.1300,0.2562,True
+db4,entropy,-0.1483,-0.1973,False

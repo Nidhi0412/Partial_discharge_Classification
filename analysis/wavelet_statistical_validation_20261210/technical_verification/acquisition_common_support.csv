@@ -1,0 +1,4 @@
+electrode,start_time_overlap_exists,overlap_lower_s,overlap_upper_s,adjustment
+All,False,-2.432e-06,-3.152e-06,not performed; observational acquisition overlap does not establish identifiability
+Pointed,False,-1.692e-06,-3.24e-06,not performed; observational acquisition overlap does not establish identifiability
+Flat,False,-2.432e-06,-3.152e-06,not performed; observational acquisition overlap does not establish identifiability

@@ -1,0 +1,7 @@
+Regime,Descriptor,M,G,Dominance
+A0,log10_total_energy,1.0016,0.3260,True
+A0,entropy,-0.1615,-0.1685,False
+A1,log10_total_energy,1.1293,0.2502,True
+A1,entropy,-0.1677,-0.1743,False
+A2,log10_total_energy,1.1299,0.2560,True
+A2,entropy,-0.1874,-0.1762,False

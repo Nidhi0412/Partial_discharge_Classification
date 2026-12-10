@@ -1,0 +1,25 @@
+wavelet,descriptor,component,between_cell_ss,relative_contribution,interpretation
+db1,log10_total_energy,material,1.2808130743281152,0.8970787864469483,share of equally weighted between-cell mean variation only
+db1,log10_total_energy,electrode,0.0658212671736473,0.04610107724697492,share of equally weighted between-cell mean variation only
+db1,log10_total_energy,interaction,0.08112550933700255,0.05682013630607683,share of equally weighted between-cell mean variation only
+db1,entropy,material,0.0512006830167555,0.8029691042898687,share of equally weighted between-cell mean variation only
+db1,entropy,electrode,0.012288465086988179,0.19271730810245533,share of equally weighted between-cell mean variation only
+db1,entropy,interaction,0.00027505246538838454,0.00431358760767615,share of equally weighted between-cell mean variation only
+db2,log10_total_energy,material,1.2765733650527982,0.8972099902371773,share of equally weighted between-cell mean variation only
+db2,log10_total_energy,electrode,0.06555596249412916,0.04607448821941678,share of equally weighted between-cell mean variation only
+db2,log10_total_energy,interaction,0.0806962973832369,0.056715521543406054,share of equally weighted between-cell mean variation only
+db2,entropy,material,0.03513313794065061,0.5258110964258542,share of equally weighted between-cell mean variation only
+db2,entropy,electrode,0.031042234021315764,0.4645856323402957,share of equally weighted between-cell mean variation only
+db2,entropy,interaction,0.0006416621011494957,0.009603271233849991,share of equally weighted between-cell mean variation only
+db3,log10_total_energy,material,1.2776477827807204,0.8974884752810262,share of equally weighted between-cell mean variation only
+db3,log10_total_energy,electrode,0.06587570139554808,0.046274633432135566,share of equally weighted between-cell mean variation only
+db3,log10_total_energy,interaction,0.08005778507697399,0.056236891286838384,share of equally weighted between-cell mean variation only
+db3,entropy,material,0.010020712362402014,0.15125200736116443,share of equally weighted between-cell mean variation only
+db3,entropy,electrode,0.03273878004438844,0.494157103924936,share of equally weighted between-cell mean variation only
+db3,entropy,interaction,0.023492272030783152,0.35459088871389954,share of equally weighted between-cell mean variation only
+db4,log10_total_energy,material,1.2768620162057043,0.8976998918014889,share of equally weighted between-cell mean variation only
+db4,log10_total_energy,electrode,0.06565587370995801,0.04615946748945058,share of equally weighted between-cell mean variation only
+db4,log10_total_energy,interaction,0.07985280196814681,0.056140640709060566,share of equally weighted between-cell mean variation only
+db4,entropy,material,0.021984410284334836,0.3129786369241379,share of equally weighted between-cell mean variation only
+db4,entropy,electrode,0.03892661716582103,0.5541745001596722,share of equally weighted between-cell mean variation only
+db4,entropy,interaction,0.00933149932544505,0.13284686291618983,share of equally weighted between-cell mean variation only

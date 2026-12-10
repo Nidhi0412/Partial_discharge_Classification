@@ -1,0 +1,5 @@
+wavelet,largest_mean_energy_detail,largest_absolute_material_log_energy_contrast_detail,same_level
+db1,2,1,False
+db2,2,2,True
+db3,2,2,True
+db4,2,1,False

@@ -1,5 +1,18 @@
 # UHF partial-discharge insulation classification
 
+## Integrated wavelet statistical validation: 10 December 2026
+
+The post-CNN statistical validation study is complete: preprocessing alignment, factorial contrasts, wavelet/detail sensitivity, 200 fixed logistic fits, technical/acquisition verification and integration with existing CNN predictions. The independent 200-fit reproduction matched the saved numerical outputs.
+
+- [Integrated results and discussion (RQ1-RQ8)](analysis/wavelet_statistical_validation_20261210/RESULTS_AND_DISCUSSION.md)
+- [Methodology](analysis/wavelet_statistical_validation_20261210/METHODOLOGY.md) | [Frozen protocol](analysis/wavelet_statistical_validation_20261210/STUDY_PROTOCOL.md)
+- [Publication tables](analysis/wavelet_statistical_validation_20261210/TABLES.md) | [Figure captions](analysis/wavelet_statistical_validation_20261210/FIGURE_CAPTIONS.md)
+- [Single-column figures](analysis/wavelet_statistical_validation_20261210/figures/single_column) | [Double-column figures](analysis/wavelet_statistical_validation_20261210/figures/double_column)
+- [Executable study code](analysis/wavelet_statistical_validation_20261210/code) | [Package guide](analysis/wavelet_statistical_validation_20261210/README.md)
+- [Verified literature](analysis/wavelet_statistical_validation_20261210/LITERATURE_BASIS.md) | [Final verification](analysis/wavelet_statistical_validation_20261210/FINAL_VERIFICATION.json)
+
+Download the repository and open the study's `ASSET_GALLERY.html` for the combined narrative, tables and figure gallery. The package includes 12 editable manuscript tables and 14 figure designs in both column layouts, as vector PDF and 650 dpi PNG. The report preserves inconclusive findings, descriptor advantages and acquisition limitations. No CNN retraining, new holdout scoring or manuscript edits were performed.
+
 ## Latest completed study: 10 December 2026
 
 The waveform-grouped db2 D1-D5 CNN study has completed all training, locked-holdout evaluation, statistical analysis, and publication asset preparation.

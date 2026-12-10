@@ -1,0 +1,19 @@
+{
+  "stage": "COMPLETE_LOCAL_AWAITING_REVIEW",
+  "completed": [
+    "source_audit",
+    "protocol",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "literature",
+    "publication",
+    "verification"
+  ],
+  "pending": [],
+  "blockers": [],
+  "github_pushed": false
+}

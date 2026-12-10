@@ -1,0 +1,5 @@
+Descriptor,Diagonal,Estimate,Lower,Upper
+log10_total_energy,M_minus_G,0.8738,0.7296,1.0180
+log10_total_energy,M_plus_G,1.3859,1.2852,1.4866
+entropy,M_minus_G,-0.0113,-0.0934,0.0709
+entropy,M_plus_G,-0.3636,-0.4283,-0.2990

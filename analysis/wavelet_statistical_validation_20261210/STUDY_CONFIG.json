@@ -1,0 +1,103 @@
+{
+  "frozen_utc": "2026-12-10T10:03:04.957596+00:00",
+  "defined_after_cnn_results": true,
+  "sequence": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "seed": 42,
+  "bootstrap_draws": 10000,
+  "alpha": 0.05,
+  "wavelets": [
+    "db1",
+    "db2",
+    "db3",
+    "db4"
+  ],
+  "depth": 5,
+  "boundary_mode": "symmetric",
+  "omitted_relative_component": "D5",
+  "cohort": "271 frozen development waveform parents; holdout excluded from all newly fitted or descriptor inference analyses",
+  "primary_descriptors": [
+    "log10_total_energy",
+    "entropy"
+  ],
+  "primary_simultaneous_family": "A2 db2 total log-energy and entropy, two diagonal contrasts each; Bonferroni 4",
+  "secondary_simultaneous_families": {
+    "A2_other_wavelet_total_entropy": 12,
+    "A2_detail_log_energy": 40,
+    "A2_relative_energy": 40,
+    "A0_total_entropy": 16,
+    "A1_total_entropy": 16
+  },
+  "factorial_holm_families": "All 4 wavelets x 12 descriptors x 7 contrasts separately in each preprocessing regime = 336 tests per regime",
+  "matched_bootstrap": "One shared 10000 x 271 cell-stratified index/count matrix reused across regimes/wavelets/descriptors and saved OOF comparisons; current content groups and recording IDs verified bijective",
+  "classifier": {
+    "class_name": "LogisticRegression",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "fit_intercept": true,
+    "class_weight": null,
+    "threshold": 0.5,
+    "scaler": "StandardScaler fit on training membership only",
+    "targets": [
+      "material_Teflon_1",
+      "electrode_Pointed_1"
+    ],
+    "features": {
+      "F1": [
+        "log10_total_energy"
+      ],
+      "F2": [
+        "entropy"
+      ],
+      "F3": [
+        "log10_total_energy",
+        "entropy"
+      ],
+      "F4": [
+        "p_D1",
+        "p_D2",
+        "p_D3",
+        "p_D4",
+        "entropy"
+      ],
+      "F5": [
+        "log10_total_energy",
+        "p_D1",
+        "p_D2",
+        "p_D3",
+        "p_D4"
+      ]
+    },
+    "primary_metric": "balanced_accuracy",
+    "expected_fits": 200,
+    "no_holdout_scoring": true
+  },
+  "cnn_baseline": "db2 F5 material; five frozen waveform development OOF comparisons; descriptive matched intervals only, no additional hypothesis tests",
+  "window_diagnostics": {
+    "baseline_units": "volts",
+    "baseline_statistics": "native source baseline and A2 centered baseline; source-aligned half-open interval",
+    "retention_basis": "baseline-centered squared-amplitude rectangle integral sum(v^2)*dt over native trace and exactly aligned native samples inside fixed window; no unverified extension/interpolation",
+    "unusual_flags": "peak outside window; endpoint 5%-segment peak >= 50% of full A2 peak; centered baseline RMS >= 50% of A2 RMS; fixed diagnostics, never exclusion",
+    "common_support": "Report actual source start-time ranges and unique dt strata; no regression adjustment if disjoint"
+  },
+  "cwt_verification": "Compare generated db2 arrays to image-manifest extrema and effective dt; no output image regeneration",
+  "plot": {
+    "width_inches": [
+      3.5,
+      7.16
+    ],
+    "png_dpi": 650,
+    "font": "Arial",
+    "vector": "PDF embedded TrueType"
+  },
+  "zero_policy": "Zero total, undefined log, nonfinite or source/partition mismatch stops affected stage; no epsilon",
+  "reproducibility": "Recompute numerical features and 200 classifiers in a separate directory and compare deterministic CSV bytes; do not rerun CNN",
+  "reporting": "No CNN modification, no seed/feature/wavelet optimization, all negative and inconclusive results retained, no GitHub push"
+}

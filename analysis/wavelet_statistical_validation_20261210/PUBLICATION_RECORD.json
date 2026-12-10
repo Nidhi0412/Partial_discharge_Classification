@@ -1,0 +1,10 @@
+{
+  "published_study": "Integrated wavelet statistical characterisation and CNN validation",
+  "repository": "Nidhi0412/Partial_discharge_Classification",
+  "target_branch": "main",
+  "publication_prepared_utc": "2026-12-10T10:31:42.598013+00:00",
+  "user_authorized_publication": true,
+  "study_artifact_manifest": "ARTIFACT_MANIFEST.json",
+  "study_snapshot_note": "STATUS.json and FINAL_VERIFICATION.json retain the verified pre-publication snapshot; this record documents subsequent publication authorization.",
+  "scope": "Study code, protocol, numerical results, reports, figures, tables, tests and reproduction outputs; existing CNN artifacts unchanged."
+}

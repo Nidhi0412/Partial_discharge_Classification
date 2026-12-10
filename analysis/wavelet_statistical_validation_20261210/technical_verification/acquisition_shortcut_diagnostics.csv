@@ -1,0 +1,4 @@
+diagnostic,balanced_accuracy,features,reproduced
+acquisition_only,1.0,"native dt (ns), source start time (us)",True
+baseline_only,0.9121247369004098,"removed A2 median, stored centered A2 RMS under original timeline comparison mask",True
+rendering_bound_only,0.9167220560540601,"single maximum of direct morl CWT magnitude (representation C), before image normalization",True

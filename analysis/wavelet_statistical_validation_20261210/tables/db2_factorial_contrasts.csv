@@ -1,0 +1,15 @@
+Descriptor,Contrast,Estimate,CI,Holm_p
+log10_total_energy,material,1.1299,"[1.0616, 1.1982]",1.37e-77
+log10_total_energy,electrode,0.2560,"[0.1877, 0.3243]",6.33e-10
+log10_total_energy,interaction,0.5681,"[0.4315, 0.7047]",5.79e-12
+log10_total_energy,material_pointed,1.4139,"[1.3247, 1.5031]",5.51e-37
+log10_total_energy,material_flat,0.8458,"[0.7411, 0.9505]",3.79e-31
+log10_total_energy,electrode_nomex,-0.0280,"[-0.1299, 0.0739]",1
+log10_total_energy,electrode_teflon,0.5401,"[0.4479, 0.6323]",1.66e-18
+entropy,material,-0.1874,"[-0.2280, -0.1469]",2.33e-14
+entropy,electrode,-0.1762,"[-0.2167, -0.1356]",6.66e-13
+entropy,interaction,0.0507,"[-0.0304, 0.1318]",1
+entropy,material_pointed,-0.1621,"[-0.2268, -0.0974]",0.000265
+entropy,material_flat,-0.2128,"[-0.2624, -0.1631]",1.31e-11
+entropy,electrode_nomex,-0.2015,"[-0.2552, -0.1478]",5.26e-08
+entropy,electrode_teflon,-0.1509,"[-0.2124, -0.0893]",0.000289

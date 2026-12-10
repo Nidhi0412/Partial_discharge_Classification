@@ -1,0 +1,7 @@
+Descriptor,Component,Share_percent
+log10_total_energy,material,89.72
+log10_total_energy,electrode,4.61
+log10_total_energy,interaction,5.67
+entropy,material,52.58
+entropy,electrode,46.46
+entropy,interaction,0.96
